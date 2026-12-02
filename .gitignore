@@ -1,0 +1,19 @@
+# SQLite journal files are local, live runtime state. Never synchronize them.
+*.sqlite-wal
+*.sqlite-shm
+
+# Per-machine settings and runtime caches.
+app-config.json
+installation.json
+media-config.json
+agent-runtime/
+connectors/
+diagnostics/
+memory/
+runs/
+od-next-run-inputs/
+od-next-task-inputs/
+
+# Generated history and preview-frame assets can be regenerated from a project.
+projects/**/.file-versions/
+projects/**/.od-frames/
