@@ -1,0 +1,21 @@
+{
+  "telemetry": {
+    "metrics": true,
+    "content": true,
+    "artifactManifest": false
+  },
+  "onboardingCompleted": true,
+  "agentId": "opencode",
+  "skillId": null,
+  "designSystemId": "default",
+  "orbit": {
+    "enabled": false,
+    "time": "08:00",
+    "templateSkillId": "orbit-general"
+  },
+  "installationId": "1cb1d169-c09e-4730-a9c9-e29f3e3417da",
+  "privacyDecisionAt": 1796236817186,
+  "customInstructions": null,
+  "projectLocations": [],
+  "defaultProjectLocationId": "default"
+}
